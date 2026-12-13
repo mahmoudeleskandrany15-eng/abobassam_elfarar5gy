@@ -102,3 +102,13 @@ button:disabled { opacity: .5; cursor: default; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
+#search {
+width: 100%;
+padding: 15px;
+background: #24211d;
+color; white;
+border: 2px solid var(--orange);
+border-radius: 8px;
+margin-bottom: 20px;
+font-size: 18px;
+}

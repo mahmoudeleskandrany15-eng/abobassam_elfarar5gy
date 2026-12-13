@@ -114,3 +114,10 @@ byId("copy").addEventListener("click", async () => {
 
 renderProducts();
 renderOrder();
+byId(search).addEventListener("input", function () {
+    const searchText = this.value.trim();
+    document.querySelectorAll(".card").forEach(card => {
+        const name = card.querySelector("h3").textContent;
+        card.hidden = !name.includes(searchText);
+     });
+});
