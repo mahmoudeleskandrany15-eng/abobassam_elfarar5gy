@@ -1,7 +1,7 @@
 // Sample prices in Egyptian pounds per kilogram. Edit them here.
 const products = [
   { id: "whole", name: "فراخ كاملة", price: 110 },
-  { id: "fillet", name: "بانيه", price: 220 },
+  { id: "fillet", name: "بانيه", price: 250 },
   { id: "thigh", name: "أوراك", price: 105 },
   { id: "drum", name: "دبابيس", price: 115 }
 ];
@@ -21,7 +21,7 @@ function announce(message) {
 
 function renderProducts() {
   byId("cards").innerHTML = products.map(({ id, name, price }) => {
-    const options = [1, 2, 3, 4, 6, 8, 12, 16].map(q =>
+    const options = [1, 2, 3, 4, 6, 8, 12, 16, 20].map(q =>
       `<option value="${q}" ${q === 4 ? "selected" : ""}>${weight(q)}</option>`
     ).join("");
     return `<article class="card">
