@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ar-EG" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#191713">
+  <title>ابو بسام | محل فراخ</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <defs>
+      <path id="rooster" d="M5 34Q0 29 2 18Q7 26 15 25Q7 22 7 12Q12 20 22 20Q31 20 32 13L30 9 34 10 34 5 38 8 41 4 42 10 46 9 44 14 50 17 43 18Q44 33 31 38L32 44 38 46 28 46 26 39 21 39 18 45 24 47 13 46 17 37Q11 36 8 31Z"/>
+      <symbol id="basket" viewBox="0 0 24 24">
+        <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+          <path d="m6 10 5-7m7 7-5-7M2 10h20l-3 10H5zM9 13v4m6-4v4"/>
+        </g>
+      </symbol>
+      <symbol id="whole" viewBox="0 0 100 60">
+        <path d="M20 44Q9 33 24 20Q39 7 57 14Q70 15 76 28L84 25Q91 21 92 27Q93 30 89 32Q93 39 85 40L76 37Q67 53 46 51Z"/>
+        <path d="M27 38Q42 12 59 24Q67 32 48 42Q36 49 27 38Z"/>
+      </symbol>
+      <symbol id="fillet" viewBox="0 0 100 60">
+        <path d="M11 40Q23 32 38 17Q56 1 73 14Q89 32 66 41Q41 53 18 48Q9 47 11 40Z"/>
+        <path d="M28 48Q49 55 75 44Q93 35 82 22M26 38Q45 35 61 21"/>
+      </symbol>
+      <symbol id="thigh" viewBox="0 0 100 60">
+        <path d="M13 31Q15 12 35 11Q51 9 59 23L80 36Q92 34 91 42Q91 47 84 46Q79 53 74 44L51 33Q38 55 22 47Q12 43 13 31Z"/>
+        <path d="M21 31Q24 19 35 19M39 41Q50 37 51 27"/>
+      </symbol>
+      <symbol id="drum" viewBox="0 0 100 60">
+        <path d="M17 34Q11 17 28 11Q46 5 51 21Q56 30 66 31L79 34Q88 29 90 36Q94 38 90 42Q88 45 83 43Q77 47 74 40L56 38Q46 37 37 43Q22 50 17 34Z"/>
+        <path d="M22 24Q24 17 32 16M53 31l17 5"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <header>
+    <nav class="wrap" aria-label="تصفّح المحل">
+      <a class="brand" href="#home"><svg viewBox="0 0 52 52" aria-hidden="true"><use href="#rooster"/></svg> ابو بسام</a>
+      <a class="menu-link" href="#products">الفراخ</a>
+      <a class="bag" href="#order"><svg aria-hidden="true"><use href="#basket"/></svg> طلبك <span id="count">٠</span></a>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero" aria-labelledby="shop">
+      <svg class="hills" viewBox="0 0 1200 150" preserveAspectRatio="none" aria-hidden="true">
+        <path fill="#493830" d="m0 75 95-49 73 33 69-46 100 67 125-53 97 48 144-65 108 53 132-56 108 65 149-57v135H0Z"/>
+        <path fill="#302722" d="m0 60 137 49 87-39 100 26 99-64 145 70 133-41 125 30 97-39 138 39 139-48v107H0Z"/>
+        <path fill="#1b1916" d="m0 90 119 26 77-13 130 23 170-44 130 39 120-27 174 31 94-27 186 20v32H0Z"/>
+      </svg>
+      <div class="hero-inner wrap">
+        <div class="intro">
+          <span class="eyebrow">محل فراخ مصري</span>
+          <h1 id="shop">ابو بسام</h1>
+          <p class="slogan">ابو بسام هيديك قبل م تنام</p>
+          <a class="cta" href="#products">شوف الفراخ <span aria-hidden="true">↓</span></a>
+        </div>
+        <svg class="mascot" viewBox="0 0 420 340" role="img" aria-labelledby="mascot-title">
+          <title id="mascot-title">ابو بسام قدّام شمس الغروب، لابس مريلة عليها ديك وماسك ساطور على كل جنب</title>
+          <defs>
+            <linearGradient id="sun" x2="0" y2="1">
+              <stop stop-color="#f9b55c"/><stop offset=".62" stop-color="#e46a31"/><stop offset="1" stop-color="#913e29"/>
+            </linearGradient>
+            <clipPath id="disc"><circle cx="210" cy="161" r="132"/></clipPath>
+            <g id="arm">
+              <path d="M144 118Q124 114 112 134L98 160 91 185 77 213 80 225 94 230 108 216 120 193 133 177 152 145Z"/>
+              <path fill="#392a23" d="m127 135-17 24-5 20 13-18 16-10zm-24 52-13 23 6 1 14-26z"/>
+              <path d="m83 217 9 5-20 38-8-4zM65 244l12 8-17 50-35-17 20-47z"/>
+              <path fill="#a76a45" d="m26 283 34 15 16-46-14 50-38-16z"/>
+              <circle cx="44" cy="280" r="2.5" fill="#a76a45"/>
+            </g>
+          </defs>
+          <circle cx="210" cy="161" r="141" fill="none" stroke="#b48153" opacity=".5"/>
+          <circle cx="210" cy="161" r="149" fill="none" stroke="#b48153" stroke-dasharray="2 9" opacity=".38"/>
+          <circle cx="210" cy="161" r="132" fill="url(#sun)"/>
+          <g clip-path="url(#disc)" fill="#a84e2e">
+            <path d="m55 169 53-9 30 2-28 4zm230-71 41-4 31 2-49 4zM47 188l85-6-48 8zm233-33 68-5-24 6z"/>
+            <path d="m60 209 55-39 32 18 75-52 65 49 38-27 50 40v112H50z"/>
+            <path fill="#743a28" d="m56 220 65-31 67 30 71-46 44 29 65-22v120H56z"/>
+          </g>
+          <g fill="#151412">
+            <use href="#arm"/><use href="#arm" transform="translate(420) scale(-1 1)"/>
+            <path d="m178 94-18 11-28 8-16 23 19 34 16 9 10 48-16 67 15 7-6 31h42l9-45h10l12 45h42l-8-32 15-8-20-68 11-49 17-12 16-30-21-24-33-9-17-12z"/>
+            <path d="M182 68Q175 44 196 38Q221 28 238 47L244 66 239 79 242 84 233 98 222 109 197 108 184 96 177 79Z"/>
+            <path fill="#49362b" d="m180 62 13-14 28-4 14 8-23-3-20 6zm7 11 17 3-3 4-12-3zm29 2 15-6-2 7-13 4zm-11 6 5-4 5 12-8 2zm-10 12 13 4 17-6-9 11-14 1z"/>
+            <path fill="#382b24" d="m163 107 11-5 17 38h37l15-39 12 6-13 45 7 35 17 98-24 12-90-7 18-100 7-37z"/>
+            <path fill="#64503d" d="m173 182 18 11 50-8-46 13-23-10zm18 23-11 63 5-60zm49 13 12 49-5-43z"/>
+            <use href="#rooster" transform="translate(190 145) scale(.75)" fill="#e8a765"/>
+          </g>
+          <path fill="#1b1916" d="m18 333 63-5-26-2 95-4 106 2 57-1-26 4 83 5-128 4z"/>
+        </svg>
+      </div>
+    </section>
+
+    <div class="wrap shop-area">
+      <section id="products" aria-labelledby="cuts">
+        <h2 id="cuts">اختار الفراخ</h2>
+        <p class="note">الأسعار دي للتجربة، وكل سعر للكيلو.</p>
+        <div class="cards" id="cards"></div>
+      </section>
+      <section id="order" aria-labelledby="order-title">
+        <h2 id="order-title"><svg aria-hidden="true"><use href="#basket"/></svg> طلبك</h2>
+        <div id="lines"></div>
+        <p class="total">الإجمالي <strong id="total">٠ جنيه</strong></p>
+        <button id="copy" disabled>انسخ الطلب</button>
+        <textarea id="manual" aria-label="نص الطلب للنسخ" readonly hidden></textarea>
+      </section>
+    </div>
+    <p id="status" role="status"></p>
+  </main>
+</body>
+</html>
